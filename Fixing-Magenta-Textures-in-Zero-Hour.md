@@ -1,5 +1,3 @@
-# Troubleshooting: Pink / Magenta Textures in Zero Hour
-
 If you launch **Command & Conquer: Generals - Zero Hour** and observe that vehicles, buildings, terrain, foliage, or UI elements appear with solid **bright pink / magenta textures**, or if certain unit models and sounds are missing entirely, this guide explains why this happens and how to resolve it.
 
 ---
