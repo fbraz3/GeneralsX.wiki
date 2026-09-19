@@ -14,6 +14,7 @@ GeneralsX is a cross-platform port of **Command & Conquer: Generals and Zero Hou
 ### Configuration & Mods
 * **[SagePatch Configuration](SagePatch-Configuration)** - Camera height, scroll speed, FPS limiter, and terrain draw distance overrides.
 * **[Russian Language Patch](Russian-Language-Patch)** - Instructions for installing Russian localization assets.
+* **[How to Install & Play Custom Missions](How-to-Install-&-Play-Custom-Missions)** - Download and play community single-player custom missions.
 
 ### Troubleshooting & Diagnostics
 * **[How to Capture & Report macOS Crashes](How-to-Capture-&-Report-macOS-Crashes)** - Extract macOS `.ips` crash logs and debug with LLDB.
