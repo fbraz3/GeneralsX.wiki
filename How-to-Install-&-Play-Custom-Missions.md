@@ -65,7 +65,7 @@ The *Command & Conquer: Generals* community has produced hundreds of custom miss
 ### 1. Official Bonus Mission: "Black Sheep"
 * **Faction**: GLA
 * **Background**: Originally developed by Electronic Arts and cut from the retail release, EA subsequently released "Black Sheep" as an official free bonus download for the base game in 2003.
-* **Download**: Available on [CNCLabs](https://www.cnclabs.com/maps/generals/map.aspx?id=125) and [ModDB](https://www.moddb.com/games/cc-generals/addons/black-sheep).
+* **Download**: Available on [CNCLabs](https://www.cnclabs.com/downloads/details/2741/) and [ModDB](https://www.moddb.com/games/cc-generals/addons/black-sheep).
 
 ### 2. CNCLabs (Community Hub)
 * **[CNCLabs Generals Single Player Maps](https://www.cnclabs.com/maps/generals/)**: Navigate to the Maps section and filter by "Single Player" or "Missions".
