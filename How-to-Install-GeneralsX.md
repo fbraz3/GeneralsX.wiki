@@ -54,7 +54,19 @@
 
 6. The Flatpak bundle ships the required userspace runtime libraries (DXVK, SDL3, SDL3_image, OpenAL, FFmpeg, and related dependencies). You do not need to install those libraries manually on the host.
 
-> **GPU Driver note**: Vulkan support must be provided by your host GPU driver. For NVIDIA use the proprietary driver, for AMD/Intel use Mesa 21+. The Flatpak bundle does not ship GPU drivers.
+> **GPU Driver note**: Vulkan support must be provided by your host GPU driver. For AMD/Intel use Mesa 21+. For NVIDIA GPUs, ensure you are using the official proprietary driver.
+>
+> [!IMPORTANT]
+> **NVIDIA GPU Users (Flatpak)**:
+> Flatpak requires a driver extension matching the exact version of your host NVIDIA kernel driver (`org.freedesktop.Platform.GL.nvidia-<driver-version>`).
+> When sideloading or installing standalone `.flatpak` bundles, Flatpak may not automatically download this driver extension. If the game crashes or exits immediately upon startup, update Flatpak to pull the matching extension:
+> ```bash
+> flatpak update
+> ```
+> If your system is running a bleeding-edge or beta driver (common on rolling distributions like Arch Linux) and Flatpak does not install it automatically, query your driver version and install the extension manually:
+> ```bash
+> flatpak install org.freedesktop.Platform.GL.nvidia-$(nvidia-smi --query-gpu=driver_version --format=csv,noheader | tr . -)
+> ```
 
 ## macOS
 

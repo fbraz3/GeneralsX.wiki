@@ -154,6 +154,9 @@ cd GeneralsX
 cmake --preset linux64-deploy
 ```
 
+> [!NOTE]
+> The `linux64-deploy` preset inherits from `default-vcpkg` and requires `vcpkg` with `VCPKG_ROOT` set in your environment (pointing to `vcpkg.cmake`). If you do not have vcpkg bootstrapped on your host, we strongly recommend using the **Docker Method** above, which runs in a container with all toolchains and dependencies pre-installed.
+
 ## Build Targets
 
 ### Docker Method (Recommended)

@@ -167,6 +167,35 @@ GeneralsX uses **DXVK** to translate DirectX 8 calls to native **Vulkan**. If th
    SDL_VIDEODRIVER=x11 ./GeneralsXZH -win
    ```
 
+4. **Flatpak: Missing NVIDIA Driver Extension (Immediate Startup Abort)**:
+   When running on an NVIDIA GPU, Flatpak requires a matching `org.freedesktop.Platform.GL.nvidia-<version>` runtime extension that corresponds exactly to the host kernel driver version (`nvidia.ko`).
+   
+   **Symptom:**
+   The game crashes immediately on startup without opening a window, and terminal output shows Vulkan instance initialization followed by an abort before enumerating physical devices:
+   ```text
+   info:  Enabled instance extensions:
+   info:    VK_KHR_surface
+   info:    VK_KHR_wayland_surface
+   /app/bin/run.sh: line XX: Aborted (core dumped)
+   ```
+
+   **Diagnosis:**
+   Inspect available Vulkan ICDs inside the Flatpak sandbox:
+   ```bash
+   flatpak run --command=bash com.fbraz3.GeneralsXZH -c 'find /usr -name "*icd*.json" 2>/dev/null'
+   ```
+   If you have an NVIDIA GPU on your host but `nvidia_icd.json` is missing from the sandbox, the required GL extension is not mounted.
+
+   **Resolution:**
+   Run `flatpak update` on the host to let Flatpak detect and download the matching NVIDIA driver extension automatically:
+   ```bash
+   flatpak update
+   ```
+   If using a bleeding-edge or beta driver (common on rolling distributions like Arch Linux) and the extension is not pulled automatically, query your driver version and install it manually:
+   ```bash
+   flatpak install org.freedesktop.Platform.GL.nvidia-$(nvidia-smi --query-gpu=driver_version --format=csv,noheader | tr . -)
+   ```
+
 ---
 
 ## 6. How to Submit a Linux Bug Report
