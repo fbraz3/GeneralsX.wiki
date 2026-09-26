@@ -19,6 +19,7 @@ GeneralsX is a cross-platform port of **Command & Conquer: Generals and Zero Hou
 ### Troubleshooting & Diagnostics
 * **[How to Capture & Report macOS Crashes](How-to-Capture-&-Report-macOS-Crashes)** - Extract macOS `.ips` crash logs and debug with LLDB.
 * **[How to Capture & Report Linux Crashes](How-to-Capture-&-Report-Linux-Crashes)** - Troubleshoot Flatpak startup, terminal logs, and debug with GDB.
+* **[How to Capture & Report Windows Crashes](How-to-Capture-&-Report-Windows-Crashes)** - Capture crash dumps (.dmp) with WER and log console output via PowerShell.
 * **[LAN / Online: Investigating Desyncs](LAN-Online-‐-Investigating-Desyncs)** - Extract and parse Deep CRC binary dumps for multiplayer sync crashes.
 
 ---
