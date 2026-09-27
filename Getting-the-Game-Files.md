@@ -1,5 +1,3 @@
-# Getting the Game Files
-
 GeneralsX is an open-source engine port — it provides the launcher and runtime, but **cannot distribute the original game assets** due to copyright. You must own a legitimate copy of *Command & Conquer: Generals - Zero Hour* (or the base game) to play.
 
 We build and test against the [Steam version](https://store.steampowered.com/app/2732960/Command__Conquer_Generals_Zero_Hour/). Other retail releases may work, but are not officially supported.
