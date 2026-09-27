@@ -1,5 +1,3 @@
-# How to Install Ranked & Multiplayer Maps
-
 In GeneralsX, online multiplayer through **GeneralsOnline (NGMP)** and **QuickMatch** primarily uses community-standard competitive and ranked maps rather than unpatched vanilla maps.
 
 This guide explains how QuickMatch map pools work, where to download the ranked map packs, and where to install them on macOS, Linux, and Windows.
