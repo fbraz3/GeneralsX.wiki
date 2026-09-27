@@ -16,7 +16,13 @@ This guide explains how QuickMatch map pools work, where to download the ranked 
 
 ## 📥 Where to Download the Maps
 
-### 1. GenTool Ranked Map Pack (Recommended)
+### 1. GeneralsX QuickMatch Official Map Pack (Recommended)
+Pre-packaged lightweight archive containing **all 22 currently active QuickMatch maps** (16 1v1 maps and 6 FFA maps):
+
+* **QuickMatch Map Pack (All-in-One)**:
+  * 🔗 [QuickMatch_Maps_ZH.zip (5 MB)](https://mega.nz/file/ZR5TkATQ#9OlYi9O5ut_6oc7IXroPl_9pJPOMfCVpSHQxP5wO_2w) *(Hosted on Mega)*
+
+### 2. GenTool Ranked Map Pack (Full Collection)
 GenTool hosts the comprehensive, official ranked map collection containing over 290 community-balanced tournament maps (including almost all `[RANK]` maps):
 
 * **All Ranked Maps (All-in-One)**:
@@ -28,8 +34,8 @@ GenTool hosts the comprehensive, official ranked map collection containing over 
     * [Maps_3v3_ZH.zip](https://www.gentool.net/download/Maps_3v3_ZH.zip) (3v3 subset)
   * 🔗 [GenTool 2024 Maps Directory](https://www.gentool.net/download/maps/) (2024 World Series tournament map packs)
 
-### 2. GameReplays / Community Tournaments
-Certain tournament maps created for recent World Series (WS) events (such as `Forest of Camelot ZH v4`, `Mirmulnir v4`, `Terraform v2`, `Beijing Uprise v4`) are available on:
+### 3. GameReplays / Community Tournaments
+Certain tournament maps created for recent World Series (WS) events (such as `Forest of Camelot ZH v4`, `Mirmulnir v4`, `Terraform v2`, `Beijing Uprise v4`) are also individually available on:
 * 🔗 [GameReplays.org Zero Hour Maps Portal](https://www.gamereplays.org/cnczerohour/portals.php?show=page&name=zero-hour-maps)
 
 ---
