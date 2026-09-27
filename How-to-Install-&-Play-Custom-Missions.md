@@ -1,5 +1,3 @@
-# How to Install & Play Custom Missions
-
 GeneralsX supports the **"Custom Mission"** menu feature introduced in the official 2025 Steam update of *Command & Conquer: Generals* and *Zero Hour*.
 
 This guide explains how custom missions work, where to install mission map files on macOS and Linux, and where to download custom single-player missions from the community.
