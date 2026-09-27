@@ -1,5 +1,3 @@
-# HOWTO: Investigating and Reporting Crashes & Issues on Linux
-
 When Command & Conquer: Generals or Zero Hour (GeneralsX) unexpectedly quits, exits immediately on startup without an error window, or crashes with a segmentation fault (`SIGSEGV`), Linux captures diagnostic logs and stack traces that are critical for identifying the problem.
 
 This guide covers how to troubleshoot silent Flatpak exits, capture terminal logs, obtain backtraces using `gdb`, check system coredumps, and report actionable bug reports to the developers.
