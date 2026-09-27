@@ -1,5 +1,3 @@
-# How to Install GeneralsX
-
 ## Prerequisites
 
 1. You must own a legitimate copy of the game. We build and test against the [Steam version](https://store.steampowered.com/app/2732960/Command__Conquer_Generals_Zero_Hour/). Other retail releases may work, but are not officially supported.
