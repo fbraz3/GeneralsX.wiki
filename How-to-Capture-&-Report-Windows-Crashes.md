@@ -1,5 +1,3 @@
-# HOWTO: Investigating and Reporting Crashes & Issues on Windows
-
 When Command & Conquer: Generals or Zero Hour (GeneralsX) unexpectedly quits, freezes on launch, or crashes with an unhandled exception (such as Access Violation `0xC0000005`), Windows provides multiple diagnostic mechanisms to capture the root cause.
 
 This guide explains how to capture real-time terminal logs, inspect engine error logs, configure Windows Error Reporting (WER) to capture crash dumps (`.dmp`), inspect Event Viewer logs, and submit an actionable bug report to the development team.
