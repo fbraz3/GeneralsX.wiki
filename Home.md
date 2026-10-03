@@ -13,6 +13,7 @@ GeneralsX is a cross-platform port of **Command & Conquer: Generals and Zero Hou
 
 ### Configuration & Mods
 * **[SagePatch Configuration](SagePatch-Configuration)** - Camera height, scroll speed, FPS limiter, and terrain draw distance overrides.
+* **[How to Install & Play Shockwave Mod](How-to-Install-&-Play-Shockwave-Mod)** - Extract and run the Shockwave mod on Linux and macOS.
 * **[Russian Language Patch](Russian-Language-Patch)** - Instructions for installing Russian localization assets.
 * **[How to Install Ranked & Multiplayer Maps](How-to-Install-Ranked-&-Multiplayer-Maps)** - Download and install community ranked map packs for QuickMatch.
 * **[How to Install & Play Custom Missions](How-to-Install-&-Play-Custom-Missions)** - Download and play community single-player custom missions.
