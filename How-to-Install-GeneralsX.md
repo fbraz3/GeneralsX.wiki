@@ -82,6 +82,46 @@
 3. Keep the original installation's `binkw32.dll` and `mss32.dll`.
 4. Launch `GeneralsXZH.exe` or `GeneralsX.exe`.
 
+## Running from a Launcher or Portable Workspace
+
+Custom launchers such as [GenHub](https://github.com/community-outpost/GenHub) prepare isolated workspace directories per profile and launch `GeneralsXZH.exe` from within them. Workspaces typically contain the executable alongside mod files and symlinked retail assets.
+
+### Asset Root Resolution Order
+
+GeneralsX resolves game assets using the following deterministic precedence:
+
+1. **Command-Line Arguments**: `-assetPath <dir>` (and `-generalsAssetPath <dir>` for base Generals data in Zero Hour).
+2. **Environment Variables**: `CNC_GENERALS_ZH_PATH` (Zero Hour) and `CNC_GENERALS_PATH` (base Generals).
+3. **Options.ini Configuration**: `[Paths]` section in `Options.ini`.
+4. **Executable Directory (Complete Workspace)**: If the executable's directory contains primary game archives (e.g., `INIZH.big` for Zero Hour or `INI.big` for Generals), GeneralsX automatically prefers the workspace over the system registry.
+5. **System Registry**: `InstallPath` in Windows registry (retail CD, EA App, Origin, Steam).
+6. **Platform Fallbacks**: App bundle Resources (`Contents/Resources`), binary directory, and current working directory.
+
+### Configuration Methods for Launchers
+
+#### 1. Automatic Workspace Detection (Out of the Box)
+If your launcher populates the workspace with the game's core `.big` archives (`INIZH.big` for Zero Hour, `INI.big` for base Generals), GeneralsX detects the complete installation and prioritizes the workspace automatically without touching the retail registry installation.
+
+#### 2. Command-Line Arguments
+Launchers can explicitly pass the workspace paths when invoking the executable:
+
+```cmd
+GeneralsXZH.exe -assetPath "C:\Path\To\Workspace" -generalsAssetPath "C:\Path\To\Workspace\ZH_Generals"
+```
+
+#### 3. Options.ini Override
+You can place an `Options.ini` directly next to `GeneralsXZH.exe` in the workspace root with:
+
+```ini
+[Paths]
+AssetPath = .\
+GeneralsAssetPath = .\ZH_Generals\
+```
+
+- Relative paths (`.\` or `.`) resolve against the executable directory, making portable workspaces fully relocatable.
+- For base Generals data in Zero Hour, nested `ZH_Generals` folders inside the workspace root are automatically detected.
+- To mount specific mod archives or loose directories with highest priority, `-mod "<dir_or_file>"` can also be passed.
+
 ## Requirements
 
 GeneralsX has been developed and tested primarily on the following environments:
