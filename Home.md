@@ -9,6 +9,7 @@ GeneralsX is a cross-platform port of **Command & Conquer: Generals and Zero Hou
 ### Getting Started
 * **[How to Install GeneralsX](How-to-Install-GeneralsX)** - Installation via Flatpak (Linux) or Native App Bundles (macOS).
 * **[Getting the Game Files](Getting-the-Game-Files)** - How to acquire and extract retail game assets (Steam, EA App, CD).
+* **[Online Multiplayer & Crossplay FAQ](Online-Multiplayer-&-Crossplay-FAQ)** - Why GeneralsX has its own online server separate from official GeneralsOnline, and how to play with Windows friends.
 * **[Fixing Magenta Textures in Zero Hour](Fixing-Magenta-Textures-in-Zero-Hour)** - Resolve missing texture purple/magenta rendering.
 
 ### Configuration & Mods
