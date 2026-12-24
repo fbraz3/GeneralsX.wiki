@@ -32,7 +32,31 @@ Your Windows friends just need a separate **GeneralsX (`win64`)** installation. 
 
 ## Can we also play over LAN?
 
-Yes! Cross-platform **LAN** multiplayer (locally or over a virtual LAN such as Tailscale, ZeroTier, or Hamachi) works across macOS, Linux, and Windows as long as everyone is running **GeneralsX**.
+Yes! Cross-platform **LAN** multiplayer (locally or over a virtual LAN such as WireGuard, Tailscale, ZeroTier, or Hamachi) works across macOS, Linux, and Windows as long as everyone is running **GeneralsX**.
+
+### LAN Lobby Discovery over WireGuard, Tailscale & Layer 3 Tunnels
+
+The classic LAN lobby discovers players and hosted games using **UDP broadcasts**. Layer 3 tunnels such as **WireGuard** and **Tailscale** carry **unicast traffic only** — they do not forward broadcast packets (in WireGuard, a broadcast destination matches at most one peer's `AllowedIPs` or is dropped). Because of this protocol limitation, players on a Layer 3 VPN tunnel will not see each other automatically in the LAN lobby, even when the tunnel IP is selected.
+
+To work around this, list the other players' tunnel IPv4 addresses as **discovery peers** so GeneralsX also sends LAN lobby packets directly by unicast:
+
+| `Options.ini` key | Environment override | Default | Description |
+|---|---|---|---|
+| `LANDiscoveryPeers = <ip> <ip> ...` | `GENERALSX_LAN_PEERS="<ip> <ip> ..."` | empty | Up to **16 IPv4 addresses** separated by spaces, commas, or semicolons. Re-read every time the LAN lobby or Direct Connect menu opens. Host names, ports, and CIDR suffixes are not accepted. |
+
+Example:
+
+```bash
+GENERALSX_LAN_PEERS="10.8.0.2 10.8.0.3" ./GeneralsXZH -win
+```
+
+Important notes:
+
+* **Select the tunnel IP as LAN IP:** Every player must still select their VPN/tunnel address in the game's Options menu (as with Direct Connect), because that is the address advertised to other players. On macOS, single-address `/32` `utun*` tunnels (Tailscale / WireGuard app) are listed after physical adapters so they do not override your regular LAN IP automatically.
+* **Both sides for lobby chat:** A hosted game appears in the lobby and can be joined as soon as one side lists the other. However, lobby chat only reaches addresses on the sender's own list, so both players should list each other for two-way lobby chat.
+* **Do not list same-LAN peers:** Only list players who are **not** on the same physical local network. A peer that already receives normal UDP broadcasts will get every lobby packet twice and see duplicate lobby chat lines.
+* **WireGuard & firewall rules:** Ensure each peer's `AllowedIPs` covers the tunnel IP/subnet of the other peers, and allow **UDP port 8086** (lobby) plus the game ports through the tunnel and local firewall, just like Direct Connect.
+* **Alternative:** **Direct Connect (by IP)** is already unicast and works without `LANDiscoveryPeers`. For zero-config cross-platform play over the internet, use **Online** mode.
 
 ---
 
